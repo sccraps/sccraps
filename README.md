@@ -20,7 +20,7 @@
     <p> dont copy my skins!! inspo is okay </p>
     <p>i cant tell tone!! please use ttgs</p>
     <p> flirting (joking or not) is always okay! I don't really care just dont go 2 far.. </p>
-    <p> -16 dni , 23+ iwc </p>
+    <p> -15 dni , 23+ iwc </p>
 
   </details>
 </div>
