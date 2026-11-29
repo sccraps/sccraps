@@ -37,4 +37,4 @@
   </details>
   </div>
 
-v lazy + quick..  + all links wip!
+[strawpage!](https://sccraps.straw.page)   ATA WIP 
