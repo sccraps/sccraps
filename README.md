@@ -37,4 +37,4 @@
   </details>
   </div>
 
-[strawpage!](https://sccraps.straw.page)   ATA WIP 
+[strawpage!](https://sccraps.straw.page)  *  [atabook !](https://sccraps.atabook.org/)
