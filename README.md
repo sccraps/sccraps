@@ -37,4 +37,21 @@
   </details>
   </div>
 
+<div align="left">
+
+  <details>
+    <summary><b> DO NOT INTERACT </b></summary>
+    <br>
+    <p> pawlickk </p>
+    <p> pennywisefans DNI </p>
+    <p> any associated friends of the previously mentioned</p>
+    <p> maggot </p>
+    <p> domo / snowyrescue </p>
+    <p> drama starters </p>
+    <p> ps. if youre going to start drama, learn the name, age and pronouns of the person youre harassing before you talk shit about them and damage their reputation. also, unhide people before talking shit so they can defend themselves. youre a pussy if you hide people just to talk shit. </p>
+
+  </details>
+</div>
+
+
 [strawpage!](https://sccraps.straw.page)  *  [atabook !](https://sccraps.atabook.org/)
